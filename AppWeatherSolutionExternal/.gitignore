@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+captures/
+
+# SDK local
+local.properties
+
+# Nativo
+.cxx/
+.externalNativeBuild/
+
+# Assinatura (nunca versionar)
+*.keystore
+*.jks
+key.properties
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

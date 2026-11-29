@@ -1,0 +1,31 @@
+# PlatformIO Arduino IDE
+.pio/
+.pioenvs/
+.piolibdeps/
+libdeps/
+.platformio/
+
+# Arduino build artifacts
+*.ino.bin
+*.ino.elf
+*.ino.map
+*.ino.partitions.bin
+build/
+
+# Ficheiros de configuração locais (segurança)
+wifi_config.h
+secrets.h
+.env
+
+# IDE e OS
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs e temporários
+*.log
+tmp/
+temp/
